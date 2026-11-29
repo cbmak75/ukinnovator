@@ -26,7 +26,7 @@ Prospective Innovator Founder applicants who want an honest first-pass before co
 
 ## Maintainer
 
-Built and maintained by Legal Artificial Intelligence Development Ltd (Legalaid), a sister company of Lawyery Ltd. Content by Chris Dias, Specialist Immigration Solicitor at Lawyery.
+Built and maintained by Legal Artificial Intelligence Development Ltd (Legalaid), a sister company of Lawyery Limited. Content by Chris Dias, immigration solicitor and co-founder of [Lawyery](https://www.lawyery.co).
 
 Related free tools from Legalaid:
 
